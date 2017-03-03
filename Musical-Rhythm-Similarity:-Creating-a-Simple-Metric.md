@@ -19,4 +19,6 @@ Looking at the Chromagram, or spread of different notes played over time, we can
 We can then calculate the beats per minute (BPM), which represents how many beats of the song occur in a minute. We can see that most frames have around 150 bpm, with some running higher, some running lower.
 ![BPM Frequency](http://i.imgur.com/qhvEiiZ.png)
 
+With our core tools in place though, let's begin constructing a simple intertemporal feature extraction module from scratch.
 
+(work in progress)

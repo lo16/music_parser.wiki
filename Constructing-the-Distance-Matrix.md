@@ -11,4 +11,4 @@ Once we can represent the MFCC in each time frame, we will be able to represent 
 
 Once we calculate the distance squared, we can use our code in dist_matrix.py to calculate a correlation matrix by frame:
 
-![MFCC Similarity Matrix](i.imgur.com/BnCOZcZ.png)
+![MFCC Similarity Matrix](i.imgur.com/qYrDV97.png)

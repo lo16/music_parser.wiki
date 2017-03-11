@@ -20,5 +20,3 @@ We can then calculate the beats per minute (BPM), which represents how many beat
 ![BPM Frequency](http://i.imgur.com/qhvEiiZ.png)
 
 With our core tools in place though, let's begin constructing a simple intertemporal feature extraction module from scratch.
-
-(work in progress)
